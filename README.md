@@ -26,14 +26,14 @@ The front door is the site: **https://santhought.github.io/Pejelagarto/** (sourc
 
 ## The twelve recipes, as the site builds them
 
-Each cell is a real stack: the tools are the ones the site links, and the commands are on the cards there.
+Each cell is a real stack: the tools are the ones the site links, and the commands are on the cards there. Full `owner/repo` paths are in the armory list below.
 
 | Space | In silico (laptop) | Wet bench (low-cost) | DIY hardware |
 | --- | --- | --- | --- |
-| **Andean orchids & epiphytes** | Epiphyte occurrence + polyploid breeding simulation: `SIB-Colombia/data-quality-open-refine`, `AlphaSimR`, `HighlanderLab/jbancic_alphasimr_plants` | Kitchen-bench micropropagation & asepsis: `obada159/fertigation-mix`, `ideatrino/asepsys`, `shmaplex/xplant_os` | Ex-vitro hardening chamber: `kizniche/Mycodo`, `xplant_os`, `rwb27/openflexure_microscope` |
-| **Colombian funga & saprotrophs** | Funga mining + lignin-enzyme screening: ColFungi, `jwohlwend/boltz`, `opencobra/cobrapy` | Sterile agar isolation & spore microscopy: ColFungi, `asepsys`, OpenFlexure | PID fruiting tent: `Mycodo`, `Pioreactor/pioreactor`, OpenFlexure |
-| **Agro-waste biomaterials** | Biopolymer & degradation modelling: Materiom Commons, `Melclic/BioPathOpt`, `cobrapy` | Coffee-husk & mycelium composite prototyping: Materiom, `asepsys`, ColFungi | Mycelium brick incubator & imaging rig: `Mycodo`, OpenFlexure, Materiom |
-| **Local open enzyme production** | De novo scaffolding & affinity pipeline: `RosettaCommons/RFdiffusion`, `boltz`, `BioPathOpt` | Royalty-free local enzyme expression: Reclone LatAm, `cobrapy`, `asepsys` | Desktop bioreactor for induction: `Pioreactor`, Reclone, OpenFlexure |
+| **Andean orchids & epiphytes** | Epiphyte records + polyploid breeding sim: `data-quality-open-refine`, `AlphaSimR`, `jbancic_alphasimr_plants` | Kitchen-bench micropropagation & asepsis: `fertigation-mix`, `asepsys`, `xplant_os` | Ex-vitro hardening chamber: `Mycodo`, `xplant_os`, `openflexure_microscope` |
+| **Colombian funga & saprotrophs** | Funga mining + lignin-enzyme screening: ColFungi, `boltz`, `cobrapy` | Sterile agar isolation & spore microscopy: ColFungi, `asepsys`, OpenFlexure | PID fruiting tent: `Mycodo`, `pioreactor`, OpenFlexure |
+| **Agro-waste biomaterials** | Biopolymer & degradation modelling: Materiom, `BioPathOpt`, `cobrapy` | Coffee-husk & mycelium composite: Materiom, `asepsys`, ColFungi | Mycelium brick incubator & imaging: `Mycodo`, OpenFlexure, Materiom |
+| **Local open enzyme production** | De novo scaffolding & affinity: `RFdiffusion`, `boltz`, `BioPathOpt` | Royalty-free local enzyme expression: Reclone LatAm, `cobrapy`, `asepsys` | Desktop bioreactor for induction: `pioreactor`, Reclone, OpenFlexure |
 
 ## The armory, by domain
 
